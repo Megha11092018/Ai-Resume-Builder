@@ -1,2 +1,8 @@
-# Ai-Resume-Builder
-The AI Resume Builder is a smart web application that helps users create professional, ATS-friendly resumes instantly using artificial intelligence. It simplifies the entire resume-building process by generating accurate, personalized content based on the user’s skills, experience, and job role.
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
